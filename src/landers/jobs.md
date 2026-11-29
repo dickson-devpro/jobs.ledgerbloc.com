@@ -392,11 +392,8 @@ fbq('track', 'PageView');
 <script>
 (function () {
   var links = [
-"https://jobs.ledgerbloc.com/work-visa-health-insurance-requirements-by-country/",
-"https://jobs.ledgerbloc.com/renting-your-first-us-apartment-new-arrivals/",
-"https://jobs.ledgerbloc.com/how-to-get-mortgage-thin-credit-file/",
-"https://jobs.ledgerbloc.com/germany-job-seeker-visa-work-visa-requirements/",
-"https://jobs.ledgerbloc.com/australia-skilled-visa-and-sponsorship/"
+"https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number",
+"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
