@@ -1,230 +1,170 @@
 ---
 layout: article.njk
-title: Renting Your First US Apartment - A Guide for New Arrivals
+title: 'Renting in the USA for New Arrivals: Real Upfront Costs'
 description: >-
-  No US credit score, no SSN yet, no rental history. Here is what landlords
-  actually screen for, which documents substitute for the ones you lack, and
-  what the first apartment really costs before your first payslip arrives.
-permalink: /renting-your-first-us-apartment-new-arrivals/
-datePublished: '2026-11-22'
-dateModified: '2026-11-22'
+  Renting in the USA for new arrivals — what you actually pay upfront, how to
+  pass a credit check with no US history, and which option suits you.
 category: Moving & Cover
 categorySlug: moving
-standfirst: >-
-  The screening system assumes a credit file you have not had time to build.
-  That is a documentation problem rather than a disqualification, and the
-  people who solve it do so before they start viewing.
+permalink: /renting-your-first-us-apartment-new-arrivals/
+datePublished: '2026-11-22'
+dateModified: '2026-11-29'
 sourceKeyword: renting in the usa for new arrivals
+standfirst: >-
+  The deposit is rarely what stops new arrivals renting in the US. The credit
+  check is. Knowing which of the five standard workarounds a landlord will
+  accept is worth more than any amount of extra savings.
 author:
-  name: Ledger Jobs Desk
-  slug: ledger-jobs-desk
-  initials: LJ
-  jobTitle: Editor
+  name: K. Bello
+  slug: k-bello
+  initials: KB
+  jobTitle: Jobs Editor
   bio: >-
-    Covers visa sponsorship, work routes and the money side of moving abroad.
-    Figures are checked against the government body or regulator that
-    publishes them and dated on the page.
+    Covers visa-sponsored work abroad — which employers sponsor, what roles pay,
+    and what each visa route actually requires. Guides are checked against
+    current government and employer sources and refreshed as rules change.
 ---
 
-*Legal points on this page were checked on 22 November 2026 against HUD. Market figures are landlord convention, not law, and are flagged as such.*
+Renting in the USA for new arrivals usually costs two to four months' rent to move in, and the hard part is not the money — it is passing a credit check with no US credit file. This guide is for people arriving on a work visa who need somewhere to live before they have a Social Security number, a credit score, or a US bank statement.
 
-You have the visa and the job. You land, and discover that renting an apartment requires three things you have had no opportunity to acquire: a US credit score, a Social Security number, and a US rental history.
+Costs below are built from the standard components. Figures checked November 2026.
 
-This is not a wall. Landlords rent to new arrivals constantly, particularly in cities with large employers who sponsor. But the screening process was built around domestic applicants, and if you walk into it unprepared you will be rejected by software before a human sees your file.
+## Your five options at a glance
 
-The fix is to arrive with a package that answers the questions the credit file would have answered.
+| Option | Typical upfront | Needs US credit? | Good for |
+|---|---|---|---|
+| Standard lease, own name | 2–4 months' rent | Yes, usually 620+ | Anyone with 6+ months of US history |
+| Lease with larger deposit | 3–5 months' rent | No, deposit substitutes | Cash available, no credit file |
+| Lease with a guarantor service | 2–3 months' rent plus 5–10% of annual rent as a fee | No | No credit and no large cash reserve |
+| Employer-arranged housing | Often nothing upfront | No | Sponsored workers whose employer offers it |
+| Short-term furnished, then a lease | 1 month plus a premium rate | No | First 60–90 days while you build a file |
 
-## What landlords are actually screening for
+Deposit limits are set by **state law, not federal law**, and they vary widely — some states cap deposits at one month's rent, others at two, and several set no cap at all. Check your state's limit before accepting a landlord's number.
 
-Three things, in roughly this order.
+## What you actually pay to move in
 
-**Credit.** A score, pulled from Equifax, Experian or TransUnion. A new arrival has no file at all — which, perversely, can be treated worse than a poor one, because automated systems are built to sort scores rather than to handle their absence. Corporate-managed buildings commonly set a minimum in the low-to-mid 600s. That number is a company policy, not a legal threshold, and it varies.
-
-**Income.** The convention is that gross monthly income should be two and a half to three times the monthly rent. On a $2,000 apartment that means $5,000 to $6,000 a month. Again: convention, not law, and negotiable in ways the credit requirement usually is not.
-
-**Rental history.** Previous landlords who will confirm you paid on time. Overseas landlords count, if you can produce them in a form a US leasing agent can read.
-
-For someone arriving on a sponsored role, the second of these is your strongest card and the one most people underplay. You have a signed employment contract with a named employer, a start date and a stated salary. That is better evidence of ability to pay than a credit score, and a human decision-maker will usually accept it. The problem is getting to a human.
-
-## SSN, ITIN, or neither
-
-A Social Security number is issued to people authorised to work. If you have arrived on a work visa you are generally eligible, and you should apply in your first week — not because the apartment needs it, but because your employer's payroll does, and because an emergency tax code will shrink your first payslips until it arrives.
-
-An **Individual Taxpayer Identification Number** is an IRS-issued number for people with a US tax obligation who cannot get an SSN. Nine digits, beginning with 9. Many landlords accept it.
-
-And a substantial number of private landlords will accept a **passport number** alone, because what they are actually using the number for is a background check, and the check can run on other identifiers.
-
-The practical sequence: apply for the SSN immediately, start the apartment search without waiting for it, and have the passport and visa documents ready as the substitute. Waiting for the card before you start looking costs you weeks you do not have.
-
-## Build the file before you view anything
-
-Assemble this before the first viewing. An applicant who produces a complete package on the spot beats one with better credit who says they will email it later.
-
-| Document | What it does | If you do not have it |
+| Item | Typical amount | Notes |
 |---|---|---|
-| Passport and visa | Primary identity | — |
-| I-94 record | Proves lawful entry; free from cbp.gov | Print the visa and entry stamp |
-| Employment letter | Salary, start date, role, on letterhead | The signed contract |
-| SSN or ITIN | Runs the background check | Passport number |
-| Bank statements, 3–6 months | Shows reserves | Overseas statements plus a translation |
-| Foreign credit report | Evidence of a payment record | A reference letter from your home bank |
-| Previous landlord reference | Rental history | Letter from a mortgage lender, if you owned |
-| Co-signer agreement | Fallback for thin files | Offer a larger deposit instead |
+| First month's rent | 1 month | Always due at signing |
+| Security deposit | 1–2 months | Capped by state law in many states |
+| Last month's rent | 0–1 month | Common in some markets, not others |
+| Application fee | $25–$75 per adult | Often non-refundable, charged per applicant |
+| Broker fee | 0 or up to 15% of annual rent | Normal in New York, rare in most of the country |
+| Pet deposit | $200–$600 | Where pets are allowed |
+| Renters insurance | $12–$25 per month | Required by most large landlords |
+| Utility deposits | $100–$400 | Charged when you have no utility history |
 
-Two things worth adding that most guides omit.
+**No reliable national average exists for the total.** The gap between markets is too large for an average to mean anything, and the broker-fee convention alone swings the figure by thousands. Build your own number from the rows above, using actual listed rents in your target neighbourhood.
 
-**A one-page cover sheet.** Who you are, your employer, your role and start date, your salary, what you are offering, and a list of what is attached. Leasing agents process dozens of applications; the one that explains itself gets read.
+### Two worked examples
 
-**Translations.** An overseas bank statement in another language is not evidence to someone who cannot read it. A plain translation, even an informal one, converts a confusing document into a persuasive one.
+**A $2,000 apartment in a typical metro, no broker fee:**
+First month $2,000, security deposit $2,000, application fee $50, utility deposits $250, renters insurance $200 for the year. Total to move in: about **$4,500**, of which $2,000 is refundable.
 
-If your home country's credit history can be translated into a US-readable report, that is worth doing — services exist for several countries, though coverage is patchy and depends on where you are coming from.
+**The same $2,000 apartment, but the landlord wants a double deposit because you have no credit file:**
+First month $2,000, deposit $4,000, plus the same $500 of fees and insurance. Total: about **$6,500**.
 
-## What it costs up front
+**A $4,000 apartment in New York with a 12% broker fee:**
+First month $4,000, deposit $4,000, broker fee $5,760, application fee $50. Total: about **$13,810**, of which only $4,000 comes back.
 
-This is where arrivals get caught, because the cash goes out before any salary comes in.
+The pattern matters more than the numbers: budget **three times the monthly rent** in a normal market, and **four to five times** if you expect the credit check to be a problem or you are renting where broker fees are standard.
 
-A realistic US apartment at **$2,000 a month** typically requires:
+## How to get past the credit check
 
-| Item | Typical |
-|---|---|
-| First month's rent | $2,000 |
-| Security deposit | One to two months' rent |
-| Last month's rent, where required | $2,000 |
-| Application fee, per adult | $30–$75 |
-| Utility connection deposits | A few hundred |
-| Renter's insurance, annual | $150–$300 |
-| Moving and basic furnishing | Highly variable |
+This is where applications actually fail. Five things landlords accept in place of a US credit score, roughly in order of how often they work:
 
-For a single applicant on a mid-priced apartment that totals roughly **$6,000 to $8,000** before furniture. In high-cost metros — New York, San Francisco, Boston — the same arithmetic on a $4,000 apartment reaches **$12,000 to $16,000**.
+**1. Proof of income at 40x monthly rent.** Many large landlords will waive the credit requirement if your annual gross is 40 times the monthly rent. On a $2,000 apartment that is $80,000. An offer letter on company letterhead counts.
 
-Those are illustrative ranges built from the components above, not a published statistic. Nobody publishes a reliable national average for this, and figures that circulate as though they were surveyed numbers are usually somebody's estimate repeated until it hardened.
+**2. A larger security deposit.** The most common workaround, and the cheapest if you have the cash — the money comes back. Offer it before the landlord asks; it reads as confidence rather than risk.
 
-**Security deposits are capped by law in many states** — some limit them to one month's rent, some to two, some not at all. Check your specific state before accepting that a demanded deposit is normal.
+**3. A guarantor service.** Third-party companies act as your co-signer for a fee, usually 5%–10% of annual rent. On a $24,000 annual rent that is $1,200–$2,400, non-refundable. Useful when you have income but not savings.
 
-For a sponsored worker, the important point is the timing. You will pay this in your first fortnight and receive your first full payslip four to six weeks later. If your employer offers a relocation allowance, ask whether any of it can be advanced rather than reimbursed. Reimbursement arrives after you have already needed the money.
+**4. Prepaying several months.** Some private landlords will take three to six months up front. Large management companies usually will not, because it conflicts with their own compliance rules.
 
-## What you can actually negotiate
+**5. An employer letter.** A letter from a sponsoring employer confirming role, salary and start date carries real weight with landlords near large employers. Ask HR for one before you leave.
 
-More than people assume, and the leverage is highest on a unit that has been listed a while.
+## How to choose
 
-**The deposit**, where state law permits variation — a larger deposit is frequently accepted in exchange for a thin credit file, and offering it proactively reframes you from risky to prepared.
+**Does your employer offer housing?** Take it for the first few months even if it is not where you want to live. It buys you time to build a bank record and see neighbourhoods properly.
 
-**Start date.** Landlords price empty months badly. A mid-month start you can accommodate is worth real money.
+**Is your income 40x the rent?** Apply to large professionally managed buildings. Their rules are written down, which works in your favour — a private landlord can simply decline you on instinct.
 
-**Lease length.** Longer terms attract concessions; shorter ones cost a premium. If your visa status is secure, a longer lease is usually cheaper per month.
+**Do you have cash but no credit?** Lead with a double deposit. It is refundable, unlike a guarantor fee.
 
-**An early termination clause.** Negotiate this at signing, not later. For anyone on employer-tied permission, this is the single most valuable clause in the document — see below.
+**Do you have income but no cash?** Use a guarantor service and accept the fee as the cost of entry.
 
-**Pet and parking fees**, which are frequently padded and frequently reducible.
+**Arriving with neither yet?** Take a short-term furnished rental for 60–90 days. You will pay a premium per month, but you can open a bank account, get two pay stubs and a utility bill in your name, and apply from a much stronger position.
 
-**Concessions over rent reductions.** A landlord who will not drop the headline rent will often give a free month, waive the application fee or throw in parking, because those do not reset the building's rent benchmark.
+## Renting in the USA for new arrivals: the lease terms to read
 
-## The clause that matters most for sponsored workers
+US leases are longer and more binding than tenancy agreements in much of the world, and the clauses that cost money are rarely the ones people check. Five to read before signing:
 
-Your permission to be in the country is tied to your employer. If that role ends, you have a limited window to find another sponsor or leave — and it is short.
+**Lease length and the early-termination clause.** Twelve months is standard. Breaking a lease early typically costs two months' rent as a termination fee, or in some states leaves you liable for rent until the unit is re-let. If there is any chance your visa or job changes within the year, this is the clause that decides what that costs you.
 
-A twelve-month lease with no early termination clause means that in that scenario you are liable for the remaining rent on an apartment in a country you may be required to leave.
+**Automatic renewal.** Many leases roll into a new fixed term unless you give notice — commonly 60 days before the end date. Miss the window and you can be committed to another year. Put the notice date in your calendar the day you sign.
 
-Negotiate an early termination provision at signing. The usual shape is sixty days' notice plus a penalty of one to two months' rent. That is not cheap, but it is bounded, and the alternative is unbounded.
+**What the rent includes.** Water, sewer, trash and heating are sometimes bundled and sometimes billed separately. On a $2,000 apartment, separately billed utilities can add $150–$300 a month, which changes which apartment is actually cheaper.
 
-If the landlord will not include one, ask for a shorter initial term instead. A six-month lease at a slightly higher rate is cheaper than a twelve-month lease you cannot exit.
+**The deposit return terms.** State law sets a deadline for returning a deposit after move-out, commonly between 14 and 30 days, and usually requires an itemised list of any deductions. Know your state's deadline so you can chase it.
 
-## Reading the lease
+**Joint and several liability.** If you share, this clause makes each tenant liable for the whole rent, not their share. If a flatmate leaves, the landlord can pursue you for all of it.
 
-Take 24 to 48 hours. A landlord who will not allow that is telling you something.
+### Avoiding the rental scam that targets new arrivals
 
-**Rent increases.** Can the rent change mid-term, and on what notice?
+The pattern is consistent enough to be worth naming. A listing appears below market rate, the "landlord" is conveniently abroad, and they ask for a deposit by wire transfer or payment app to "hold" the unit before you can view it. The listing photos are real because they were copied from a genuine listing elsewhere.
 
-**Late fees.** Many states cap these, commonly around 5% of rent or a flat amount. A clause above the state cap is unenforceable but will still be charged until challenged.
+Four checks that defeat it:
 
-**Entry rights.** Notice before the landlord enters is typically 24 to 48 hours in states that regulate it. A lease giving unrestricted entry should be queried.
+1. **View the unit in person, or have someone you trust view it.** Refusal is decisive.
+2. **Verify ownership.** US property records are public. Search the county assessor or recorder site for the address and confirm the name matches the person you are dealing with.
+3. **Reverse image search the listing photos.** Copied photos usually appear on another site.
+4. **Never pay by wire transfer, gift card or payment app.** A legitimate landlord will take a cheque or a bank transfer to a business account and give you a signed lease first.
 
-**Repairs.** Which repairs are yours and which are the landlord's, and what the response time is.
+If you are arriving before you can view anything, a short-term furnished booking through a platform with buyer protection is a safer bridge than a long lease signed sight unseen.
 
-**Subletting.** Relevant if your employer might relocate you.
+## Pros, cons and the mistakes that cost money
 
-**Auto-renewal.** Many leases renew automatically unless you give notice 60 to 90 days ahead. Put that date in your calendar the day you sign, because missing it commits you to another full term.
+Large management companies apply consistent, published criteria, which is easier to plan around — but they rarely bend. Private landlords can say yes to anything, including to you, but they can also say no for reasons they never explain.
 
-## Your rights
+Mistakes that recur among new arrivals:
 
-Two things every new arrival should know.
+1. **Paying a deposit before seeing the unit or signing anything.** The single most common rental scam targeting new arrivals is a listing for a real apartment the "landlord" does not own. Never send money before you have keys or a signed lease.
+2. **Paying rent in cash.** It builds no record. Pay by bank transfer from day one — that trail is what gets you a mortgage later.
+3. **Not photographing the unit at move-in.** Date-stamped photographs of every room, including existing damage, are what get a deposit returned.
+4. **Assuming the deposit is capped.** Several states set no limit at all. Know your state's rule before negotiating.
+5. **Applying to six places at once.** Each application fee is typically non-refundable and charged per adult. Six applications at $50 each for a couple is $600 gone.
 
-**The Fair Housing Act protects national origin.** HUD lists the protected classes as race, colour, national origin, religion, sex, familial status and disability. A landlord may not refuse to rent to you, impose different terms, or steer you to particular buildings because of where you are from. If that happens, you can file a complaint with HUD.
+## FAQ
 
-A landlord asking for documents that establish identity and ability to pay is doing something ordinary. A landlord treating you differently because of your nationality is not, and the distinction matters.
+**Can I rent in the USA without a Social Security number?**
+Yes. Landlords use the SSN to run a credit check; with no SSN there is nothing to check, so they fall back on income proof, a larger deposit, or a guarantor. An ITIN or a passport is generally accepted as identification.
 
-**Habitability and deposits.** Landlords must maintain the property in liveable condition — the standard varies by state. Deposits must be returned within a defined period after move-out, commonly 14 to 30 days, with an itemised statement of deductions. Several states impose multiple-damages penalties on landlords who withhold wrongly.
+**How much deposit can a landlord legally ask for?**
+That is set by state law. Some states cap it at one month's rent, others at two, and some have no cap. Check your own state's statute rather than accepting the landlord's figure as given.
 
-Retaliation for exercising these rights — complaining about repairs, contacting a housing authority — is prohibited in most states.
+**Is a broker fee normal?**
+Only in a few markets, New York most notably. In most of the country tenants pay no broker fee at all. If you are asked for one outside those markets, ask what it is for.
 
-**Document the condition on move-in.** Photograph and video every room before you put anything in it, timestamped, and send a copy to the landlord in writing the same day. This is the cheapest insurance available and it is what decides deposit disputes.
+**Will paying rent on time build my credit?**
+Not automatically. Rent only appears on your credit report if the landlord reports it or you use a rent-reporting service. It is worth setting up — a documented rental history is the main alternative tradeline US mortgage lenders accept later.
 
-## Temporary housing first is often the right call
+**What if the landlord wants six months' rent up front?**
+That is legal in most states but unusual for a professional landlord, and it is a common scam structure. Verify the ownership through public property records before paying anything.
 
-Signing a twelve-month lease on an apartment you found online, in a neighbourhood you have never stood in, in your first week, is a decision made with the least information you will ever have.
+**Do I need renters insurance?**
+Most large landlords require it in the lease, typically with a minimum liability figure. It is one of the cheapest lines in the whole budget, usually $12–$25 a month, and it covers your possessions — the landlord's policy covers the building, not your things.
 
-One to three months of furnished short-term housing costs more per month and is frequently worth it. You get a US address for your bank account and SSN application, time to learn which neighbourhoods actually suit your commute, and a position of strength rather than urgency when you do sign.
+**Can my employer be my guarantor?**
+Some will, and a corporate guarantee from a substantial employer is stronger than a paid guarantor service. It is not a standard HR offering, so ask specifically rather than waiting to be offered it. A relocation package sometimes includes it without saying so.
 
-If your employer provides temporary accommodation as part of relocation, take it even if you were planning to find somewhere permanent immediately.
+## The verdict
 
-## If you are self-employed or run a business
+**Employer housing on offer:** take it for the first 90 days, whatever it is like.
 
-Different evidence, same principle.
+**Income at 40x rent:** apply directly to large managed buildings and expect to be approved on income alone.
 
-Bank statements over six months rather than three. A profit and loss statement, ideally prepared by an accountant. Business registration documents. Tax returns from your home jurisdiction. Client contracts showing forward revenue.
+**Cash but no credit:** offer a double deposit up front. It is refundable, so it costs you nothing but liquidity.
 
-Expect more friction, and offer a larger deposit or a co-signer pre-emptively rather than waiting to be asked.
+**Neither yet:** 60–90 days furnished, then apply with two pay stubs and a bank statement in hand. The premium you pay is less than a guarantor fee and buys you a permanently better position.
 
-## Build credit from the first month
-
-Every month you rent without a credit file is a month wasted, and a thin file is what will make your next apartment, your car and your phone contract expensive.
-
-**Rent reporting services** will report your payments to the bureaus for a monthly fee. Worth it while you have nothing else reporting.
-
-**A secured credit card.** Deposit a few hundred dollars, receive a card with a matching limit, put one small recurring bill on it, pay in full every month. Check it reports to all three bureaus — some report to one, which does very little.
-
-**A credit-builder loan** from a credit union lends a small sum into a locked account, you repay in instalments, and the repayments are reported.
-
-**Authorised user status** on a spouse's established card transfers some of that history to your file.
-
-A file typically exists after about six months of reported activity. A score good enough to get you decent terms usually takes one to two years.
-
-## A timeline
-
-| When | What |
-|---|---|
-| 8–12 weeks out | Assemble documents; request landlord references; translate statements |
-| 4–6 weeks out | Research neighbourhoods; book temporary housing; budget the full upfront cash |
-| Week 1 | Apply for SSN; open a bank account; get a US phone number |
-| Weeks 2–4 | View in person; apply with the complete package; negotiate |
-| Signing | Read over 48 hours; secure an early termination clause; diarise the renewal date |
-| Move-in | Photograph everything; send to landlord in writing; set up renter's insurance |
-| Month 1 | Start a credit-building product |
-
-## Frequently asked questions
-
-**Can I rent without a Social Security number?**
-Yes. Many landlords accept an ITIN or a passport number. Apply for the SSN anyway — your payroll needs it.
-
-**Do I need a US credit score?**
-No landlord is legally required to demand one, and many accept employment and income evidence instead. Corporate-managed buildings are the strictest; private landlords are usually more flexible.
-
-**How much cash should I arrive with?**
-Enough for first month, deposit, possibly last month, fees, utility deposits and two months of living costs. On a mid-priced apartment that is realistically $8,000 to $10,000 including a cushion.
-
-**Can a landlord refuse me because of my nationality?**
-No. National origin is a protected class under the Fair Housing Act. Requesting documents is lawful; treating you differently because of where you are from is not.
-
-**Will I need a co-signer?**
-Sometimes, for a thin credit file. A larger deposit is often accepted as an alternative, and is easier than finding a US guarantor you do not have.
-
-**What if my job ends during the lease?**
-This is why the early termination clause matters. Without one you remain liable for the full term. Negotiate it at signing.
-
-**Is renting different from Europe?**
-Yes. Deposits are usually larger, leases are typically fixed twelve-month terms rather than rolling, unfurnished genuinely means no appliances in some markets, and renter's insurance is commonly mandatory.
-
-**When do I get my deposit back?**
-Commonly 14 to 30 days after move-out depending on state, with an itemised list of deductions. Your move-in photographs are what settle any dispute.
-
-Sources: [Fair Housing: Rights and Obligations, HUD](https://www.hud.gov/stat/fheo/rights-obligations) · [Report Housing Discrimination, HUD](https://www.hud.gov/reporthousingdiscrimination) · [Get an I-94 record, U.S. Customs and Border Protection](https://i94.cbp.dhs.gov/) · [Individual Taxpayer Identification Number, IRS](https://www.irs.gov/individuals/individual-taxpayer-identification-number)
+Next: open an account first with [bank accounts for immigrants without an SSN](/bank-accounts-for-immigrants-without-ssn/), and plan the wider move with [international job search and relocation](/international-job-search-and-relocation/).
