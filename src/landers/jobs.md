@@ -393,7 +393,8 @@ fbq('track', 'PageView');
 (function () {
   var links = [
 "https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number",
-"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026"
+"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
+"https://jobs.ledgerbloc.com/renting-your-first-us-apartment-new-arrivals/"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
