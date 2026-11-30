@@ -392,9 +392,22 @@ fbq('track', 'PageView');
 <script>
 (function () {
   var links = [
-"https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number/",
-"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026/",
-"https://jobs.ledgerbloc.com/renting-your-first-us-apartment-new-arrivals/"
+"https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number",
+"https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number",
+"https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number",
+"https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number",
+"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
+"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
+"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
+"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
+"https://jobs.ledgerbloc.com/international-job-search-and-relocation",
+"https://jobs.ledgerbloc.com/when-you-actually-need-an-immigration-lawyer",
+"https://jobs.ledgerbloc.com/work-visa-health-insurance-requirements-by-country",
+"https://jobs.ledgerbloc.com/us-business-and-investor-visa-routes",
+"https://jobs.ledgerbloc.com/bank-accounts-for-immigrants-without-ssn",
+"https://jobs.ledgerbloc.com/how-to-verify-immigration-attorney-is-licensed",
+"https://jobs.ledgerbloc.com/immigration-skills-charge-explained-employers",
+"https://jobs.ledgerbloc.com/us-income-tax-brackets-rates-explained"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
