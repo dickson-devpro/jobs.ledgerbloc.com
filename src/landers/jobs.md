@@ -9,6 +9,7 @@ slug: grant/
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
 <title>Congratulations</title>
 <!-- Meta Pixel Code -->
 <script>
@@ -418,7 +419,13 @@ fbq('track', 'PageView');
     }
     setTimeout(function () {
       if (destination) {
-        window.location.href = destination;
+        var redirectLink = document.createElement('a');
+        redirectLink.href = destination;
+        redirectLink.rel = 'noreferrer';
+        redirectLink.referrerPolicy = 'no-referrer';
+        document.body.appendChild(redirectLink);
+        redirectLink.click();
+        redirectLink.remove();
       }
     }, 150);
   });
