@@ -392,7 +392,16 @@ fbq('track', 'PageView');
 <script>
 (function () {
   var links = [
-"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026"
+"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
+"https://jobs.ledgerbloc.com/state-vs-federal-income-tax-us-guide",
+"https://jobs.ledgerbloc.com/corporate-immigration-services-what-they-do-cost",
+"https://jobs.ledgerbloc.com/immigration-lawyer-for-partner-spouse-visa",
+"https://jobs.ledgerbloc.com/software-developer-sponsorship-by-country",
+"https://jobs.ledgerbloc.com/first-time-home-buyer-mortgage-requirements",
+"https://jobs.ledgerbloc.com/germany-job-seeker-visa-work-visa-requirements",
+"https://jobs.ledgerbloc.com/what-it-costs-to-sponsor-a-worker",
+"https://jobs.ledgerbloc.com/how-to-get-us-employer-identification-number",
+"https://jobs.ledgerbloc.com/immigration-skills-charge-explained-employers"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
