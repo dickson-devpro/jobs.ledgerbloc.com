@@ -393,7 +393,16 @@ fbq('track', 'PageView');
 <script>
 (function () {
   var links = [
-"https://jobs.ledgerbloc.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026"
+"https://visa.hausadailynews.com/fha-vs-va-vs-conventional",
+"https://visa.hausadailynews.com/sponsor-licence-compliance-and-revocation",
+"https://visa.hausadailynews.com/health-insurance-on-a-us-work-visa",
+"https://visa.hausadailynews.com/first-time-buyer-mortgages-us-2026",
+"https://visa.hausadailynews.com/certificate-of-sponsorship-explained",
+"https://visa.hausadailynews.com/do-you-need-an-immigration-lawyer",
+"https://visa.hausadailynews.com/va-home-loans-2026",
+"https://visa.hausadailynews.com/finding-international-work-opportunities",
+"https://visa.hausadailynews.com/filing-us-taxes-while-living-abroad",
+"https://visa.hausadailynews.com/fbar-and-fatca-explained"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
