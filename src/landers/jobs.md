@@ -393,16 +393,7 @@ fbq('track', 'PageView');
 <script>
 (function () {
   var links = [
-"https://visa.hausadailynews.com/do-you-need-an-immigration-lawyer",
-"https://visa.hausadailynews.com/do-you-need-an-immigration-lawyer",
-"https://visa.hausadailynews.com/do-you-need-an-immigration-lawyer",
-"https://visa.hausadailynews.com/do-you-need-an-immigration-lawyer",
-"https://visa.hausadailynews.com/do-you-need-an-immigration-lawyer",
-"https://visa.hausadailynews.com/va-home-loans-2026",
-"https://visa.hausadailynews.com/sponsor-licence-compliance-and-revocation",
-"https://visa.hausadailynews.com/how-to-file-a-us-tax-return",
-"https://visa.hausadailynews.com/first-time-buyer-mortgages-us-2026",
-"https://visa.hausadailynews.com/us-spouse-and-partner-visas"
+"https://visa.hausadailynews.com/how-to-file-a-us-tax-return"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
