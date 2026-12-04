@@ -393,25 +393,10 @@ fbq('track', 'PageView');
 <script>
 (function () {
   var links = [
-"https://visa.hausadailynews.com/do-you-need-an-immigration-lawyer",
-"https://visa.hausadailynews.com/us-spouse-and-partner-visas",
-"https://visa.hausadailynews.com/us-investor-visa-eb5-e2-requirements",
-"https://visa.hausadailynews.com/bank-accounts-for-immigrants-no-ssn",
-"https://visa.hausadailynews.com/how-to-apply-for-us-immigration",
-"https://visa.hausadailynews.com/software-developer-visa-routes-compared",
-"https://visa.hausadailynews.com/immigration-skills-charge-cost-of-sponsoring",
 "https://visa.hausadailynews.com/hiring-international-staff-uk-checklist",
-"https://visa.hausadailynews.com/va-home-loans-2026",
-"https://visa.hausadailynews.com/how-to-file-a-us-tax-return",
-"https://visa.hausadailynews.com/how-to-check-an-employer-is-a-licensed-sponsor",
-"https://visa.hausadailynews.com/mortgage-insurance-explained",
-"https://visa.hausadailynews.com/sponsor-licence-compliance-and-revocation",
-"https://visa.hausadailynews.com/minimum-credit-score-for-a-mortgage",
-"https://visa.hausadailynews.com/itin-ssn-or-ein-which-number-you-need",
+"https://visa.hausadailynews.com/software-developer-visa-routes-compared/",
 "https://visa.hausadailynews.com/how-to-pay-us-tax-from-abroad",
-"https://visa.hausadailynews.com/which-us-tax-form-do-you-need",
 "https://visa.hausadailynews.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
-"https://visa.hausadailynews.com/how-to-get-a-va-loan"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
