@@ -393,9 +393,7 @@ fbq('track', 'PageView');
 <script>
 (function () {
   var links = [
-"https://visa.hausadailynews.com/how-to-pay-us-tax-from-abroad",
-"https://visa.hausadailynews.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
-"https://visa.hausadailynews.com/filing-us-taxes-while-living-abroad"
+"https://visa.hausadailynews.com/how-to-pay-us-tax-from-abroad"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
