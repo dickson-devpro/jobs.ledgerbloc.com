@@ -394,25 +394,9 @@ fbq('track', 'PageView');
 (function () {
   var links = [
 "https://visa.hausadailynews.com/how-to-pay-us-tax-from-abroad",
-"https://visa.hausadailynews.com/software-developer-visa-routes-compared",
 "https://visa.hausadailynews.com/hiring-international-staff-uk-checklist",
 "https://visa.hausadailynews.com/best-brokerage-accounts-for-non-resident-aliens-in-the-usa-2026",
-"https://visa.hausadailynews.com/how-us-income-tax-works",
-"https://visa.hausadailynews.com/fbar-and-fatca-explained",
-"https://visa.hausadailynews.com/uk-sponsor-licence-key-personnel",
-"https://visa.hausadailynews.com/filing-us-taxes-while-living-abroad",
-"https://visa.hausadailynews.com/how-to-get-a-us-employer-identification-number-in-2026",
-"https://visa.hausadailynews.com/finding-international-work-opportunities",
-"https://visa.hausadailynews.com/what-an-immigration-lawyer-costs",
-"https://visa.hausadailynews.com/which-us-tax-form-do-you-need",
-"https://visa.hausadailynews.com/how-to-check-an-employer-is-a-licensed-sponsor",
-"https://visa.hausadailynews.com/how-to-get-a-va-loan",
-"https://visa.hausadailynews.com/first-time-buyer-mortgages-us-2026",
-"https://visa.hausadailynews.com/getting-a-loan-for-a-house-timeline",
-"https://visa.hausadailynews.com/how-to-apply-for-a-uk-sponsor-licence-2026",
-"https://visa.hausadailynews.com/va-home-loans-2026",
-"https://visa.hausadailynews.com/sponsor-licence-compliance-and-revocation",
-"https://visa.hausadailynews.com/certificate-of-sponsorship-explained"
+"https://visa.hausadailynews.com/filing-us-taxes-while-living-abroad"
   ];
   var radios = document.querySelectorAll('input[name="amount"]');
   var button = document.getElementById('continue-button');
